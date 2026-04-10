@@ -1,0 +1,104 @@
+<resources>
+    <string name="login_login">Войти</string>
+    <string name="login_email">Электронная почта</string>
+    <string name="login_email_invalid">Неверный адрес электронной почты</string>
+    <string name="login_password">Пароль</string>
+
+    <string name="setting_title">Главное меню</string>
+    <string name="setting_theme">Тема</string>
+    <string name="setting_theme_automatic">Автоматически</string>
+    <string name="setting_theme_light">Дневная</string>
+    <string name="setting_theme_twilight">Сумеречная</string>
+    <string name="setting_theme_night">Полуночная</string>
+    <string name="setting_theme_sunrise">Рассветная</string>
+    <string name="setting_theme_aurora">Аврора</string>
+    <string name="setting_logout">Выйти</string>
+    <string name="setting_logout_confirm">Выйти?</string>
+    <string name="setting_language">Язык</string>
+
+    <string name="todo_done">Готово</string>
+    <string name="todo_today">Сегодня</string>
+    <string name="todo_scheduled">Планирование</string>
+    <string name="todo_all">Все</string>
+    <string name="todo_rename">Переименовать</string>
+    <string name="todo_skip">Отмена</string>
+    <string name="todo_add">Выбрать</string>
+    <string name="todo_note">Заметка</string>
+    <string name="todo_add_note">Добавить заметку</string>
+    <string name="todo_new_list">Новый список</string>
+    <string name="todo_my_list">Мой список</string>
+    <string name="todo_no_list">Нет списков</string>
+    <string name="todo_no_task">Нет задач</string>
+    <string name="todo_cancel">Отмена</string>
+    <string name="todo_group_default_name">Группа без названия</string>
+    <string name="todo_group_menu">Меню группы</string>
+    <string name="todo_group_menu_add_remove_list">Добавить/удалить список</string>
+    <string name="todo_group_menu_rename">Переименовать группу</string>
+    <string name="todo_group_menu_delete">Удалить группу</string>
+    <string name="todo_group_menu_ungroup">Разгруппировать списки</string>
+    <string name="todo_create_group">Создать группу</string>
+    <string name="todo_create_group_hint">Назовите группу</string>
+    <string name="todo_create_group_positive">Создать группу</string>
+    <string name="todo_create_list_default_name">Список без названия</string>
+    <string name="todo_create_list">Новый список</string>
+    <string name="todo_create_list_hint">Введите название списка</string>
+    <string name="todo_create_list_positive">Создать список</string>
+    <string name="todo_rename_list">Переименовать список</string>
+    <string name="todo_rename_list_positive">Сохранить</string>
+    <string name="todo_add_task">Добавить задачу</string>
+    <string name="todo_add_task_completed">Завершено</string>
+    <string name="todo_rename_task">Переименовать задачу</string>
+    <string name="todo_update_group_list">Добавить список в группу</string>
+    <string name="todo_step_rename">Переименовать шаг</string>
+    <string name="todo_step_next">Следующий шаг</string>
+    <string name="todo_add_due_date_task">Добавить срок выполнения</string>
+    <string name="todo_add_due_date_time_task">Время</string>
+    <string name="todo_add_due_date_repeat_task">Повторять</string>
+    <string name="todo_repeat_never">Никогда</string>
+    <string name="todo_repeat_daily">Ежедневно</string>
+    <string name="todo_repeat_weekdays">По будням</string>
+    <string name="todo_repeat_weekly">Еженедельно</string>
+    <string name="todo_repeat_monthly">Ежемесячно</string>
+    <string name="todo_repeat_yearly">Ежегодно</string>
+
+    <string name="todo_task_item_info">%1$s из %2$s</string>
+    <string name="todo_task_in_progress_date_creation_second">Создано только что</string>
+    <string name="todo_task_in_progress_date_creation_minute">Создано %1$s минуту назад</string>
+    <string name="todo_task_in_progress_date_creation_hour">Создано %1$s час назад</string>
+    <string name="todo_task_in_progress_date_creation_yesterday">Создано вчера</string>
+    <string name="todo_task_in_progress_date_creation_date">Создано %1$s</string>
+    <string name="todo_task_complete_date_today">Завершено сегодня</string>
+    <string name="todo_task_complete_date_yesterday">Завершено вчера</string>
+    <string name="todo_task_complete_date">Завершено %1$s</string>
+    <string name="todo_task_note_update_second">Обновлено только что</string>
+    <string name="todo_task_note_update_minute">Обновлено %1$s минуту назад</string>
+    <string name="todo_task_note_update_hour">Обновлено %1$s час назад</string>
+    <string name="todo_task_note_update_yesterday">Обновлено вчера</string>
+    <string name="todo_task_note_update_date">Обновлено %1$s</string>
+
+    <string name="todo_task_today">Сегодня</string>
+    <string name="todo_task_tomorrow">Завтра</string>
+    <string name="todo_task_yesterday">Вчера</string>
+    <string name="todo_task_due_date_today">Срок истекает сегодня</string>
+    <string name="todo_task_due_date_tomorrow">Срок истекает завтра</string>
+    <string name="todo_task_due_date_yesterday">Срок истёк вчера</string>
+    <string name="todo_task_due_date">Срок %1$s</string>
+
+    <string name="todo_task_channel_name">Задачи-напоминания</string>
+    <string name="todo_task_channel_description">Уведомления для напоминаний</string>
+    <string name="todo_task_notification_action_snooze">Через 15 минут</string>
+
+    <string name="todo_search">Поиск задач</string>
+
+    <string name="todo_show_complete">Показывать завершённые задачи</string>
+    <string name="todo_hide_complete">Скрывать завершённые задачи</string>
+
+    <string name="todo_select_time">Выберите время</string>
+
+    <string name="nav_home">Главная</string>
+    <string name="nav_calendar">Календарь</string>
+    <string name="nav_lists">Списки</string>
+    <string name="nav_settings">Настройки</string>
+    <string name="nav_new_list">Новый список</string>
+    <string name="nav_new_group">Новая группа</string>
+</resources>
