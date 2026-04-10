@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # TuDu — Список дел и задач 📋
 
 <p align="center">
@@ -129,3 +130,8 @@ You may obtain a copy of the License at
 ---
 
 <p align="center">Сделано с ❤️ для удобного планирования дел</p>
+=======
+# TuDu
+
+Приложение для списков дел
+>>>>>>> c961760bba08fe96f059fc6ace73951d9efcdde7
