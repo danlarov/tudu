@@ -38,7 +38,6 @@
 <p align="center">
   <img src="art/scr1.jpg" width="180" alt="Главный экран"/>
   <img src="art/scr2.jpg" width="180" alt="Тёмная тема"/>
-  <img src="art/scr3.jpg" width="180" alt="Настройки"/>
   <img src="art/scr4.jpg" width="180" alt="Календарь"/>
   <img src="art/scr5.jpg" width="180" alt="Списки"/>
 </p>
