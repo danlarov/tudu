@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # TuDu — Список дел и задач 📋
 
 <p align="center">
@@ -11,18 +10,38 @@
 </p>
 
 <p align="center">
-  <a href="https://gitverse.ru/..."><img src="https://img.shields.io/badge/Platform-Android-green.svg"/></a>
+  <img src="https://img.shields.io/badge/Platform-Android-green.svg"/>
   <img src="https://img.shields.io/badge/Min%20SDK-26-blue.svg"/>
   <img src="https://img.shields.io/badge/Kotlin-2.1.10-purple.svg"/>
   <img src="https://img.shields.io/badge/Jetpack%20Compose-1.7.8-orange.svg"/>
   <img src="https://img.shields.io/badge/License-Apache%202.0-lightgrey.svg"/>
 </p>
 
+<p align="center">
+  <a href="https://www.rustore.ru/catalog/app/com.tudu.android.mylist">
+    <img src="https://img.shields.io/badge/Скачать%20в-RuStore-blue?style=for-the-badge" alt="Скачать в RuStore"/>
+  </a>
+</p>
+
+---
+
+## 📲 Демо-версия
+
+Приложение доступно для скачивания в **RuStore**:
+
+👉 [https://www.rustore.ru/catalog/app/com.tudu.android.mylist](https://www.rustore.ru/catalog/app/com.tudu.android.mylist)
+
 ---
 
 ## 📱 Скриншоты
 
-<!-- Добавьте скриншоты сюда -->
+<p align="center">
+  <img src="art/scr1.jpg" width="180" alt="Главный экран"/>
+  <img src="art/scr2.jpg" width="180" alt="Тёмная тема"/>
+  <img src="art/scr3.jpg" width="180" alt="Настройки"/>
+  <img src="art/scr4.jpg" width="180" alt="Календарь"/>
+  <img src="art/scr5.jpg" width="180" alt="Списки"/>
+</p>
 
 ---
 
@@ -89,7 +108,7 @@ app/
 
 1. Клонируй репозиторий:
 ```bash
-git clone https://gitverse.ru/.../tudu.git
+git clone https://gitverse.ru/danlarin/TuDu.git
 ```
 
 2. Открой проект в Android Studio
@@ -130,8 +149,3 @@ You may obtain a copy of the License at
 ---
 
 <p align="center">Сделано с ❤️ для удобного планирования дел</p>
-=======
-# TuDu
-
-Приложение для списков дел
->>>>>>> c961760bba08fe96f059fc6ace73951d9efcdde7
